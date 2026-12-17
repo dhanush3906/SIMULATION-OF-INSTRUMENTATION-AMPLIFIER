@@ -61,14 +61,9 @@ Where:
 
 ## OBSERVATION TABLE
 
-| S.No | V1 (V) | V2 (V) | Output Voltage (V) |
-|---|---:|---:|---:|
-| 1 | 0.1 | 0.2 | |
-| 2 | 0.1 | 0.3 | |
-| 3 | 0.1 | 0.4 | |
-| 4 | 0.1 | 0.5 | |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/caa26203-68d0-47b2-8175-4913461d1853" />
 
 ## RESULT
 Thus, the instrumentation amplifier circuit was designed and simulated successfully. The output voltage was observed and verified with the theoretical gain equation
-<img width="1918" height="963" alt="image" src="https://github.com/user-attachments/assets/1cec4a55-5055-48c3-a3a1-8d3a293baf4e" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/e8aca358-b596-4f13-9d4b-a752b994b64f" />
 
